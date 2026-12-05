@@ -109,7 +109,7 @@ if(!rm&&!save&&hasIO&&vids.length){
 
 /* Sections ease in */
 if(!rm&&hasIO){
-  var secs=all('main section:not(.home-hero):not(.editorial-hero):not(.room-hero):not(.landing-hero), .closing-band, .proof-strip');
+  var secs=all('main section:not(.home-hero):not(.editorial-hero):not(.room-hero):not(.landing-hero):not(.vhero):not(.about-hero), .closing-band, .proof-strip');
   secs.forEach(function(s){s.classList.add('reveal')});
   onView(secs,function(s){s.classList.add('in')},{threshold:.08});
 }
