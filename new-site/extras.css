@@ -17,11 +17,9 @@
 .cta-row{display:flex;flex-wrap:wrap;gap:20px;margin-top:30px}
 @media(max-width:900px){.image-trio,.show-grid{grid-template-columns:1fr}.image-trio img{height:460px}.show-grid img{height:320px}.closing-band{height:440px}}
 
-:root{--ramp:80px}
-@media(max-width:900px){:root{--ramp:56px}}
-.blush-panel,.blush,.stat-band{background:linear-gradient(180deg,#f6ebe6 0,#e8c3c0 var(--ramp),#e8c3c0 calc(100% - var(--ramp)),#f6ebe6 100%)}
-.manifesto{background:linear-gradient(180deg,#f6ebe6 0,#e8c3c0 var(--ramp),#e8c3c0 55%,#7a4f48 82%,#2a1a16 100%)}
-.ink-panel,.ink{background:linear-gradient(180deg,#f6ebe6 0,#2a1a16 var(--ramp),#2a1a16 calc(100% - var(--ramp)),#f6ebe6 100%)}
+/* Colour panels meet the page on a clean, hard edge: flat colour, no fades */
+.blush-panel,.blush,.stat-band,.manifesto{background:#e8c3c0}
+.ink-panel,.ink{background:#2a1a16}
 .slideshow{position:relative;margin:34px 0 40px}
 .slide-stage{position:relative;height:560px;overflow:hidden;background:#2a1a16}
 .slide-stage figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.2s ease}
@@ -131,9 +129,7 @@ h1.stack{font-size:inherit;line-height:1;margin:6px 0 20px;max-width:none}
 .stack-b em{color:#a3394a;font-style:italic}
 
 .editorial-hero h1.stack{font-size:inherit;max-width:900px}
-/* Fluid section dividers: a soft hand-drawn curve instead of a hard edge */
 main>section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(.blush):not(.ink){position:relative}
-main>section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(.blush):not(.ink)::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 28' preserveAspectRatio='none'%3E%3Cpath d='M0 14 C 200 0, 400 28, 800 14 S 1400 0, 1600 14' fill='none' stroke='%23a3394a' stroke-opacity='.45' stroke-width='1.2'/%3E%3C/svg%3E") center/100% 100% no-repeat;pointer-events:none}
 .proof-strip{border-bottom-color:#2a1a1655}
 .tile-pair,.tile+.tile{border-color:#2a1a1655}
 
@@ -143,10 +139,9 @@ main>section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(
    Type: var(--font-display), var(--font-label), as set in the main sheet.
    ===================================================================== */
 
-/* Dividers: a hairline that fades at both ends, with a diamond at its centre.
-   Replaces the hand-drawn curve above. */
-main>section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(.blush):not(.ink)::before{left:6%;right:6%;top:0;height:1px;background:linear-gradient(90deg,#2a1a1600,#2a1a1645 16%,#2a1a1645 calc(50% - 20px),#2a1a1600 calc(50% - 20px),#2a1a1600 calc(50% + 20px),#2a1a1645 calc(50% + 20px),#2a1a1645 84%,#2a1a1600)}
-main>section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(.blush):not(.ink)::after{content:"";position:absolute;left:50%;top:0;width:8px;height:8px;border:1px solid #a3394a;background:var(--bone);transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
+/* Dividers: one crisp hairline, and only where two pale sections meet.
+   No fades and no ornaments; colour blocks meet on a clean edge. */
+main>section.section:not(.blush-panel):not(.ink-panel):not(.blush):not(.ink)+section.section:not(.editorial-hero):not(.blush-panel):not(.ink-panel):not(.blush):not(.ink):not(.after-band)::before{content:"";position:absolute;left:7%;right:7%;top:0;height:1px;background:rgba(42,26,22,.13);pointer-events:none}
 
 /* Chapter labels: number, then a rule that draws in as the section arrives */
 .eyebrow.num{display:flex;align-items:center;gap:14px;color:#a3394a}
@@ -365,7 +360,7 @@ main>section.section.after-band::before,main>section.section.after-band::after{d
 .vband-copy>p:last-child{max-width:560px;margin:0;font-size:18px;line-height:1.6;color:rgba(246,235,230,.9)}
 /* the same film, quietly, behind an ink section */
 .has-vbg{position:relative;overflow:hidden;isolation:isolate}
-.has-vbg>.vbg{z-index:-1;opacity:.3;-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 78%,transparent)}
+.has-vbg>.vbg{z-index:-1;opacity:.4;filter:brightness(.8)}
 
 /* Story: an editorial pair of photographs */
 .collage{position:relative;padding:0 11% 16% 0}
@@ -423,9 +418,6 @@ main>section.section.after-band::before,main>section.section.after-band::after{d
 html.fx .wipe.lift img{transition:transform 1.9s cubic-bezier(.2,.7,.2,1),scale 1.8s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1),filter 1s ease}
 main .lift:hover img{transform:none}
 html.fx main .wipe.lift.in:hover img{transform:none}
-/* the last ink section runs straight into the ink footer, with no pale band between */
-main>section.ink-panel:last-child{background:linear-gradient(180deg,#f6ebe6 0,#2a1a16 var(--ramp),#2a1a16 100%)}
-main>section.has-vbg:last-child>.vbg{-webkit-mask-image:linear-gradient(transparent,#000 24%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 24%,#000 70%,transparent)}
 /* series tiles: the photo dims under the words when they open */
 .m4 .mtile::before{background:linear-gradient(to top,rgba(42,26,22,.92) 0,rgba(42,26,22,.6) 40%,rgba(42,26,22,.12) 70%,rgba(42,26,22,0) 100%)}
 .m4 .mtile:hover img,.m4 .mtile:focus-visible img{filter:brightness(.62) saturate(1.04)}
@@ -469,3 +461,5 @@ main>section.has-vbg:last-child>.vbg{-webkit-mask-image:linear-gradient(transpar
 /* press and stage: the photo keeps its 3:4 shape so its caption stays inside the section */
 .media-grid{align-items:start}
 .media-grid figure img{height:auto}
+/* On a phone the wide films are cropped hard: keep the frame on where she stands */
+@media(max-width:700px){.vband .vbg{object-position:66% 50%}.vband{background-position:66% 50%}}
