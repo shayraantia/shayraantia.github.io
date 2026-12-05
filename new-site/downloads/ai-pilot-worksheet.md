@@ -1,5 +1,5 @@
 # Make AI useful
-## A one-page pilot worksheet from Shayra Antia
+## A one-page pilot worksheet from Shayra
 
 Start with one repeatable task, an approved tool, and public or synthetic examples. Review every output.
 

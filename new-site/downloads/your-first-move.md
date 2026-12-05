@@ -1,5 +1,5 @@
 # Your first move
-## A first-week worksheet from Shayra Antia
+## A first-week worksheet from Shayra
 
 A bigger life starts with one useful next step. Use 30–45 minutes a day, or move at the pace that works for your life.
 
