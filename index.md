@@ -94,7 +94,9 @@ Shayra trained as a scientist, in biomedical sciences with a minor in psychology
 
 Trading and crypto taught her how value moves and how liquidity gets created. She invested in a seat in high-level rooms such as Board of Advisors, then turned that access toward building: technology products, business formation, customers and go-to-market.
 
-As CEO of TouchBrick she ran business operations, brought in the talent and engineering, set the vision and brand, and found the stages to show the product. A company she led reached an $8M market value at its peak, up from $300K, with real liquidity behind it. Before PrivacyPal, she and her cofounder and CEO, Jason Melo, built an AI contact centre when no single model could carry a customer call. In 2024 she took an AI company public.
+As CEO of TouchBrick she ran business operations, brought in the talent and engineering, set the vision and brand, and found the stages to show the product.
+
+Separately from TouchBrick, she has built lasting value with real liquidity behind it: a company she led reached an $8M market value at its peak, up from $300K. Before PrivacyPal, she and her cofounder and CEO, Jason Melo, built an AI contact centre when no single model could carry a customer call. In 2024 she took an AI company public.
 
 Today she is Cofounder and COO of PrivacyPal. Modeling taught her how people see you, and why showing up well matters as much as the work. She is based in South Florida, works across Miami and Silicon Valley, and is a first-generation Colombian-American, a wife and a mother.
 
