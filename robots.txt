@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://shayra.com/sitemap.xml
+
+# For AI agents: https://shayra.com/llms.txt and https://shayra.com/index.md

@@ -2,57 +2,62 @@
 
 The personal site of Shayra Antia, served as a static build on GitHub Pages.
 
-## Current state: under review
+## Current state: live
 
-The root of the domain shows a holding page with her name and nothing else.
-**The site itself lives at `/new-site/`** while Shayra reviews it. Crawlers are
-blocked by `robots.txt`, every page carries `noindex, nofollow`, no sitemap is
-published, and `404.html` is the holding page, so a wrong URL reveals nothing.
+The site launched at the root of the domain on 5 December 2026, replacing the
+holding page. Search engines are welcome: `robots.txt` allows everything and
+points at `sitemap.xml`, and no page carries `noindex` except `404.html`.
 
-This is obscurity, not access control. Anyone who learns the path can read the
-site. It keeps the work off search results and away from casual visitors; it is
-not a substitute for permission.
+- **Old `/new-site/` links keep working.** GitHub Pages serves `404.html` for any
+  missing path, and that page forwards anything under `/new-site/` to the same
+  page at the root.
+- **`/partners/reach` is kept on purpose but linked from nowhere** and left out of
+  the sitemap. Share it directly when it is useful.
 
 ## What this repository is
 
-A pre-rendered export. The site is authored as a React application elsewhere;
-this repository holds the built HTML, CSS, fonts and images that GitHub Pages
-serves. There is no build step here and no JavaScript on the pages: every route
-is complete HTML, so links are plain page loads and the site works with
-scripting disabled.
+A pre-rendered export of a React application, **since edited in place**. The
+HTML here is ahead of the source it was exported from: the December 2026 revamp
+(film heroes, the rooms logo row, the What I am building page, one footer on
+every page, contact forms) exists only in this repository.
+
+**Do not re-export from the source project and copy the result over this
+repository.** That would discard the revamp. Port the changes to the source
+first, or keep editing here.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
-| `index.html`, `404.html` | The holding page |
-| `new-site/` | The site: home, her story, the journal, AI and business, the room, the partner surface |
-| `new-site/collateral/` | The two partnership briefs, as PDFs |
-| `new-site/_next/static/` | Compiled stylesheet and the four brand typefaces |
+| `index.html` and one folder per page | Home, story (`about`), for leaders (`the-room`), for brands (`partners`, with `portfolio`, `lookbook`, `reach`), what I am building (`privacypal`), the journal, guides, links |
+| `extras.css`, `extras.js` | The revamp layer over the compiled stylesheet: film heroes, the logo row and its phone marquee, reveals, the contact form styling |
+| `contact.js` | The contact forms. Every link with `data-form="intro\|partnership\|hospitality\|booking\|note"` opens its form; its `mailto:` href is the fallback without scripts |
+| `images/logos/` | The rooms logos as one-colour alpha masks. `privacypal.svg` is PrivacyPal's own light-background logo, shown exactly as published because its brand rules forbid recolouring |
+| `_next/static/` | Compiled stylesheet and the brand typefaces |
+| `media/` | Background films and their posters |
+| `collateral/`, `downloads/` | Partnership briefs and downloadable files |
+| `404.html` | Not-found page; forwards old `/new-site/` links |
+| `sitemap.xml`, `robots.txt` | Open to search engines |
+| `index.md`, `llms.txt` | The site for AI agents. `index.md` is the whole site as one Markdown document (who she is, why work with her, every contact route, guidance for agents); `llms.txt` is the standard short entry point that links to it. Every page links to `index.md` from its head (`rel="alternate" type="text/markdown"`) and from the footer ("For AI agents"). Update `index.md` whenever a page's facts change |
 | `CNAME` | The custom domain |
-| `robots.txt` | Blocks everything while under review |
 | `.nojekyll` | Required. Without it Jekyll drops `_next/`, because it starts with an underscore |
 | `service-worker.js` | Retires the previous site's service worker. Do not delete |
 
-## Updating
+## Contact forms
 
-In the source project:
+Messages are delivered by **Web3Forms** (`api.web3forms.com`) to me@shayra.com.
+Spam is stopped by **hCaptcha**, using Web3Forms' shared free-plan site key and
+checked on Web3Forms' server, plus a hidden honeypot field.
 
-```bash
-BASE_PATH=/new-site ./export-static.sh out
-```
+The access key in `contact.js` is public by design: it can only send mail to
+that one inbox, and the server rejects any submission without a valid hCaptcha
+token. On `localhost` the forms use hCaptcha's test key, so sends from a local
+preview are refused; test on the live site.
 
-Copy the result into `new-site/`, keeping `CNAME`, `.nojekyll` and `robots.txt`
-at the repository root.
+If a send fails, the visitor is offered a `mailto:` link with their message
+already filled in.
 
-## Going live
+## Caching
 
-Three steps, in the source project and here:
-
-1. Remove `robots:{index:false,follow:false}` from `app/layout.tsx`.
-2. Run `./export-static.sh out` with **no** `BASE_PATH`. That publishes at the
-   root, restores the permissive `robots.txt` and writes a fresh `sitemap.xml`.
-3. Copy the result over this repository's root, delete `new-site/`, and keep
-   `service-worker.js`.
-
-The holding page is then replaced by the real home page.
+`extras.css`, `extras.js` and `contact.js` are loaded with a `?v=` stamp. Bump it
+on every page when any of them changes, or returning visitors keep the old file.

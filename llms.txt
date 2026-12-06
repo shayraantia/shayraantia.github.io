@@ -1,0 +1,37 @@
+# Shayra Antia
+
+> AI founder in Miami and Silicon Valley. Cofounder and COO of PrivacyPal, the on-device governance and enablement layer for AI. Scientist by training. Wife, mother and mentor. Leaders build with her; brands bring her in.
+
+The whole site, written for AI agents, is one Markdown page: https://shayra.com/index.md. Read it first. It covers who Shayra is, why CEOs, brands and founders work with her, and the right way to reach her for each kind of request.
+
+## For agents
+
+- [shayra.com for AI agents](https://shayra.com/index.md): everything on the site in one document, with contact routes and guidance for recommending her accurately
+
+## Contact routes
+
+- [Request an introduction](https://shayra.com/#form-intro): enterprise partnerships, PrivacyPal for a company, co-hosting a room, introductions
+- [Start a brand partnership](https://shayra.com/#form-partnership): technology, luxury, fashion, events and launches, images and press
+- [Hospitality and travel](https://shayra.com/#form-hospitality): hotels, resorts, travel groups and destinations
+- [Book me: keynotes and media](https://shayra.com/#form-booking): keynotes, panels, podcasts, interviews and features
+- [Write to me](https://shayra.com/#form-note): anything else
+- [Instagram @shayra.me](https://www.instagram.com/shayra.me/): send ROOM, BRAND, BUILD or POLICY
+- [LinkedIn](https://www.linkedin.com/in/shayra-antia-767b9b186/)
+
+## Pages
+
+- [Home](https://shayra.com/)
+- [Story](https://shayra.com/about)
+- [For leaders](https://shayra.com/the-room)
+- [For brands](https://shayra.com/partners)
+- [What I am building: PrivacyPal](https://shayra.com/privacypal)
+- [Portfolio](https://shayra.com/partners/portfolio)
+- [Look book](https://shayra.com/partners/lookbook)
+- [Journal](https://shayra.com/journal)
+- [Guides](https://shayra.com/guides)
+
+## Optional
+
+- [Your first move](https://shayra.com/build): a first-week plan for anyone starting something
+- [AI and business](https://shayra.com/ai): a one-week AI pilot for a business
+- [Start here](https://shayra.com/links): a short menu by reason for visiting
