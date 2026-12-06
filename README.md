@@ -39,6 +39,8 @@ first, or keep editing here.
 | `404.html` | Not-found page; forwards old `/new-site/` links |
 | `sitemap.xml`, `robots.txt` | Open to search engines |
 | `index.md`, `llms.txt` | The site for AI agents. `index.md` is the whole site as one Markdown document (who she is, why work with her, every contact route, guidance for agents); `llms.txt` is the standard short entry point that links to it. Every page links to `index.md` from its head (`rel="alternate" type="text/markdown"`) and from the footer ("For AI agents"). Update `index.md` whenever a page's facts change |
+| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The S in Young Serif, in the site red `#a3394a`. The SVG shows the S alone in light browser tabs and on a bone tile in dark ones; the ICO (16, 32, 48) and the 180px touch icon use the tile |
+| `images/og/shayra-share.jpg` | The link-preview image (1200x630) every page names in its Open Graph and X tags. Her face sits inside the centred square some apps crop to |
 | `CNAME` | The custom domain |
 | `.nojekyll` | Required. Without it Jekyll drops `_next/`, because it starts with an underscore |
 | `service-worker.js` | Retires the previous site's service worker. Do not delete |
