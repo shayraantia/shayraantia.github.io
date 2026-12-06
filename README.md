@@ -32,7 +32,7 @@ first, or keep editing here.
 | `index.html` and one folder per page | Home, story (`about`), for leaders (`the-room`), for brands (`partners`, with `portfolio`, `lookbook`, `reach`), what I am building (`privacypal`), the journal, guides, links |
 | `extras.css`, `extras.js` | The revamp layer over the compiled stylesheet: film heroes, the logo row and its phone marquee, reveals, the contact form styling |
 | `contact.js` | The contact forms. Every link with `data-form="intro\|partnership\|hospitality\|booking\|note"` opens its form; its `mailto:` href is the fallback without scripts |
-| `images/logos/` | The rooms logos, all seven as one-colour alpha masks (ink, turning berry on hover). `privacypal.png` is made from PrivacyPal's published logo; its penguin is Twemoji (CC BY 4.0), credited in the footer of pages that show it |
+| `images/logos/` | The rooms logos, all seven as one-colour alpha masks (ink, turning berry on hover). `privacypal.png` is made from PrivacyPal's published logo. No attribution line is shown on this site (Shayra's decision, 2026-12-05: PrivacyPal carries the attribution) |
 | `_next/static/` | Compiled stylesheet and the brand typefaces |
 | `media/` | Background films and their posters |
 | `collateral/`, `downloads/` | Partnership briefs and downloadable files |

@@ -640,6 +640,3 @@ html.cm-lock,html.cm-lock body{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.cm-scrim,.cm-panel,.cm-photo img{transition:none}.cm-done:not([hidden])>*{animation:none}}
 .vhero-film-stage h1{font-size:clamp(46px,6.3vw,104px)}
 
-/* v7: the Twemoji credit under the footer on pages that show the PrivacyPal mark */
-footer .credit{display:block;margin-top:6px;font-size:10px;letter-spacing:.04em;opacity:.55}
-footer .credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
